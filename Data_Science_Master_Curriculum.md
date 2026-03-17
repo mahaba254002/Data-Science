@@ -47,6 +47,9 @@ The biggest mistake beginners make is rushing to algorithms without understandin
 * **Information Theory:** Entropy, Cross-Entropy, KL Divergence *(Crucial for loss functions in classification)*.
 
 ### 2. Programming Powerhouse
+> [!NOTE]
+> For a comprehensive guide on efficient Python, NumPy, and Pandas, refer to [Programming Foundations Deep Dive](file:///b:/Data%20Science/Programming_Foundations_Deep_Dive.md).
+
 * **Core Python:** Data structures, OOP, decorators, generators.
 * **Vectorization (NumPy):** Broadcasting, matrix operations.
 * **Data Wrangling (Pandas):** Apply functions, `groupby`, window functions, multi-indexing.
